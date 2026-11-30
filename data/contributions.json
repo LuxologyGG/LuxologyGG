@@ -1,6 +1,6 @@
 {
   "username": "luxologygg",
-  "fetched_at": "2026-11-29T15:36:26.355956Z",
+  "fetched_at": "2026-11-30T19:18:16.865215Z",
   "days": [
     {
       "date": "2025-11-30",
@@ -1824,14 +1824,19 @@
     },
     {
       "date": "2026-11-29",
+      "level": 1,
+      "count": 1
+    },
+    {
+      "date": "2026-11-30",
       "level": 0,
       "count": 0
     }
   ],
   "stats": {
-    "total_last_year": 2658,
+    "total_last_year": 2659,
     "current_streak": 0,
-    "longest_streak": 70,
+    "longest_streak": 71,
     "best_day": {
       "date": "2026-08-01",
       "level": 4,
@@ -1850,7 +1855,7 @@
       "2026-08": 444,
       "2026-09": 515,
       "2026-10": 333,
-      "2026-11": 554
+      "2026-11": 555
     }
   }
 }
